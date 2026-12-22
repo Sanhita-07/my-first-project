@@ -1,0 +1,4 @@
+Hello GitHub!
+I am an IT student.
+I learning GitHub step by step.
+This is my first uploded file.
